@@ -1,15 +1,17 @@
-<!-- Horizontal gradient divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" width="100%" />
-
-<h1 align="center">Hi there, I'm Manthan Choudhury 👋</h1>
-
+<!-- Header Banner -->
 <p align="center">
-  <strong>DevOps Engineer &nbsp;|&nbsp; Cloud Enthusiast &nbsp;|&nbsp; Automation Advocate</strong>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Manthan%20Choudhury&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%E2%80%A2%20Cloud%20Infrastructure%20%E2%80%A2%20Automation%20%26%20GitOps&descAlignY=62&descSize=16" alt="Manthan Choudhury — DevOps Engineer" width="100%" />
 </p>
 
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=7AA2F7&center=true&vCenter=true&width=680&lines=Cloud+Architecture+%E2%80%A2+AWS+%E2%80%A2+Azure+%E2%80%A2+OpenStack;Kubernetes+%E2%80%A2+Docker+%E2%80%A2+Rancher+%E2%80%A2+Helm;CI%2FCD+%E2%80%A2+Terraform+%E2%80%A2+Ansible+%E2%80%A2+GitOps+with+Argo+CD;Observability+%26+Reliability+%E2%80%A2+Prometheus+%E2%80%A2+Grafana" alt="DevOps and Cloud specialties" />
+</p>
+
+<!-- Social Links -->
 <p align="center">
   <a href="https://www.linkedin.com/in/manthan-choudhury/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/ManthanChoudhury">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -34,85 +36,99 @@
 
 ---
 
-<img height="180" align="right" alt="Developer coding animation" src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" />
+## 👋 About Me
 
-Welcome to my GitHub profile! I'm a passionate DevOps Engineer focused on creating scalable, secure, and high-performing cloud solutions. With hands-on experience in cloud infrastructure and DevOps practices, I thrive on solving complex challenges and optimizing workflows through automation.
+<img height="185" align="right" alt="Developer coding animation" src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" />
 
-### 🔧 What I Do
-- **Cloud Architecture:** Designing and implementing cloud solutions using AWS, Azure, and OpenStack.
-- **Containerization & Orchestration:** Leveraging Docker, Kubernetes, and Rancher to build resilient and scalable systems.
-- **CI/CD & GitOps:** Building automated pipelines with Jenkins, GitHub Actions, and Argo CD for smooth, continuous delivery.
-- **Infrastructure as Code (IaC):** Provisioning and managing infrastructure consistently with Terraform.
-- **Configuration Management:** Automating system configurations with Ansible for reliability and repeatability.
-- **Monitoring & Performance:** Tracking system health and availability with Prometheus and Grafana.
+I'm a **DevOps Engineer** focused on building scalable, secure, and high-performing cloud platforms. With hands-on experience in cloud infrastructure and automation, I enjoy eliminating manual toil, hardening delivery pipelines, and keeping distributed systems observable and reliable.
 
-### 💡 What Drives Me
-- **Automation:** Reducing manual work through scripting and automation to save time and improve efficiency.
-- **Continuous Learning:** Exploring new technologies and best practices across the evolving cloud-native landscape.
-- **Collaboration:** Working with teams and open-source communities to build reliable, impactful software.
+- ☁️ **Cloud & Infrastructure:** Designing and automating environments on **AWS**, **Azure**, and **OpenStack**
+- ☸️ **Containers & GitOps:** Operating workloads with **Docker**, **Kubernetes**, **Rancher**, **Helm**, and **Argo CD**
+- ⚙️ **CI/CD & Automation:** Streamlining delivery with **Jenkins**, **GitHub Actions**, **Terraform**, and **Ansible**
+- 📈 **Observability:** Monitoring availability and performance with **Prometheus** and **Grafana**
+- 🤝 **Open to collaborate** on cloud-native infrastructure, DevOps tooling, and automation projects
 
-### 👨‍💻 What You'll Find Here
-- **Projects:** Repositories covering cloud deployments, Kubernetes/GitOps pipelines, automation scripts, and more.
-- **Collaborations:** Open-source contributions and shared engineering work.
-- **Learning:** Documentation, cheatsheets, and hands-on guides from day-to-day experiments.
-
-Let's connect and collaborate to build something amazing together! 🌐
+<br clear="right" />
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-**Cloud, DevOps & Observability**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,openstack,terraform,ansible,docker,kubernetes,jenkins,githubactions,prometheus,grafana,linux" alt="AWS, Azure, OpenStack, Terraform, Ansible, Docker, Kubernetes, Jenkins, GitHub Actions, Prometheus, Grafana, Linux" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
-  <img src="https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white" alt="Rancher" />
-</p>
-
-**Languages & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,bash,go,ts,cpp,dart,flutter,git,vscode" alt="Python, Bash, Go, TypeScript, C++, Dart, Flutter, Git, VS Code" />
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <strong>Cloud, DevOps &amp; Observability</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=aws,azure,openstack,terraform,ansible,docker&perline=6" alt="AWS, Azure, OpenStack, Terraform, Ansible, Docker" /><br />
+      <img src="https://skillicons.dev/icons?i=kubernetes,jenkins,githubactions,prometheus,grafana,linux&perline=6" alt="Kubernetes, Jenkins, GitHub Actions, Prometheus, Grafana, Linux" /><br /><br />
+      <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
+      <img src="https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white" alt="Rancher" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Languages &amp; Developer Tools</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=python,bash,go,ts,cpp&perline=5" alt="Python, Bash, Go, TypeScript, C++" /><br />
+      <img src="https://skillicons.dev/icons?i=dart,flutter,git,vscode&perline=4" alt="Dart, Flutter, Git, VS Code" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📊 GitHub Stats
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/ManthanChoudhury/python_webapp_microservices">
+    <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ManthanChoudhury&repo=python_webapp_microservices&theme=tokyonight&hide_border=true" alt="python_webapp_microservices repository card" />
+  </a>
+  <a href="https://github.com/ManthanChoudhury/automation_using_terraform_task6">
+    <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ManthanChoudhury&repo=automation_using_terraform_task6&theme=tokyonight&hide_border=true" alt="automation_using_terraform_task6 repository card" />
+  </a>
+</p>
+
+| Project | Focus | Stack |
+| --- | --- | --- |
+| [**python_webapp_microservices**](https://github.com/ManthanChoudhury/python_webapp_microservices) | End-to-end CI/CD with Jenkins, Docker agents, and GitOps deployment on Kubernetes | `Jenkins` `Docker` `K8s` `Argo CD` |
+| [**devopsfied_project**](https://github.com/ManthanChoudhury/devopsfied_project) | Go web service with Dockerfile, Helm chart, ingress, GitHub Actions, and GitOps | `Go` `Helm` `K8s` `GitHub Actions` |
+| [**devops**](https://github.com/ManthanChoudhury/devops) | Jenkins pipelines, Docker builds, Linux shell scripts, and Kubernetes cheatsheets | `Jenkins` `Docker` `Shell` `Linux` |
+| [**Kubernetes_multi_node_Cluster…**](https://github.com/ManthanChoudhury/Kubernetes_multi_node_Cluster_on_multicloud_using_automation-Terraform-Ansible-) | Multi-cloud, multi-node Kubernetes cluster automation | `Terraform` `Ansible` `K8s` |
+| [**automation_using_terraform_task6**](https://github.com/ManthanChoudhury/automation_using_terraform_task6) | WordPress on Kubernetes backed by AWS RDS | `Terraform` `AWS` `K8s` |
+| [**multicloud**](https://github.com/ManthanChoudhury/multicloud) | Automated AWS cloud infrastructure provisioning | `Terraform` `AWS` |
+| [**blogsite**](https://github.com/ManthanChoudhury/blogsite) | Automated WordPress + MySQL deployment | `Docker Compose` `WordPress` `MySQL` |
+| [**Instagram_clone**](https://github.com/ManthanChoudhury/Instagram_clone) | Cross-platform mobile app clone (4⭐, 2 forks) | `Flutter` `Dart` |
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
   <a href="https://github.com/ManthanChoudhury">
-    <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ManthanChoudhury&show_icons=true&theme=tokyonight&hide_border=true" alt="Manthan's GitHub stats" />
+    <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ManthanChoudhury&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Manthan's GitHub statistics" />
   </a>
   <a href="https://github.com/ManthanChoudhury">
-    <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ManthanChoudhury&layout=compact&theme=tokyonight&hide_border=true" alt="Manthan's top languages" />
+    <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ManthanChoudhury&layout=compact&langs_count=6&hide=jupyter%20notebook&theme=tokyonight&hide_border=true" alt="Manthan's top programming languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ManthanChoudhury">
+    <img width="68%" src="https://streak-stats.demolab.com?user=ManthanChoudhury&theme=tokyonight&hide_border=true" alt="Manthan's GitHub contribution streak" />
   </a>
 </p>
 
 ---
 
-### 🚀 Featured Projects
+## 🎮 Games Made
 
-- [**python_webapp_microservices**](https://github.com/ManthanChoudhury/python_webapp_microservices) — CI/CD pipeline with Jenkins, Docker build agents, and GitOps deployment to Kubernetes via Argo CD.
-- [**devopsfied_project**](https://github.com/ManthanChoudhury/devopsfied_project) — Go web app complete with Dockerfile, Helm chart, Kubernetes manifests, ingress controller, GitHub Actions, and GitOps setup.
-- [**devops**](https://github.com/ManthanChoudhury/devops) — Jenkins pipelines, Docker builds, Linux/shell automation scripts, and Kubernetes cheatsheets.
-- [**Kubernetes_multi_node_Cluster_on_multicloud_using_automation-Terraform-Ansible-**](https://github.com/ManthanChoudhury/Kubernetes_multi_node_Cluster_on_multicloud_using_automation-Terraform-Ansible-) — Multi-cloud, multi-node Kubernetes cluster automation using Terraform and Ansible.
-- [**automation_using_terraform_task6**](https://github.com/ManthanChoudhury/automation_using_terraform_task6) — Deploy WordPress on Kubernetes with AWS RDS provisioned via Terraform.
-- [**multicloud**](https://github.com/ManthanChoudhury/multicloud) — AWS cloud infrastructure automation with Terraform.
-- [**blogsite**](https://github.com/ManthanChoudhury/blogsite) — Automated WordPress and MySQL blog setup using Docker Compose.
-- [**Instagram_clone**](https://github.com/ManthanChoudhury/Instagram_clone) — Flutter & Dart mobile app clone.
+> Linked directly to source repositories while the custom domain (`souldev.me`) Pages routes return 404.
 
-### 🎮 Games Made
+| Game | Description | Stack |
+| --- | --- | --- |
+| [**Mario Game**](https://github.com/ManthanChoudhury/Mario) | Browser platformer | `JavaScript` `HTML` |
+| [**Snake Game**](https://github.com/ManthanChoudhury/Snake_game_project) | Classic Snake using OOP and queue logic | `JavaScript` `HTML` `CSS` |
+| [**Covid Fighter**](https://github.com/ManthanChoudhury/covid_fighter) | Arcade-style browser game | `JavaScript` `HTML` |
+| [**Spin-Wheel**](https://github.com/ManthanChoudhury/Game_dev_spinwheelgames) | Spin and Win game built with Phaser 2D | `JavaScript` `Phaser 2D` |
+| [**Sudoku-Self-Solving**](https://github.com/ManthanChoudhury/Sudoku_game_solver) | Interactive Sudoku solver using backtracking | `JavaScript` `HTML` `CSS` |
 
-> Repository links are used below while the custom domain (`souldev.me`) Pages routes are unavailable.
-
-- [**Mario Game**](https://github.com/ManthanChoudhury/Mario) — JavaScript & HTML platformer.
-- [**Snake Game**](https://github.com/ManthanChoudhury/Snake_game_project) — Classic Snake game built with JS, HTML, and OOP/queue logic.
-- [**Covid Fighter**](https://github.com/ManthanChoudhury/covid_fighter) — Browser arcade game in JavaScript.
-- [**Spin-Wheel**](https://github.com/ManthanChoudhury/Game_dev_spinwheelgames) — Spin and Win game built with the Phaser 2D framework.
-- [**Sudoku-Self-Solving**](https://github.com/ManthanChoudhury/Sudoku_game_solver) — Interactive Sudoku solver using backtracking.
-
-<!-- Horizontal gradient divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" width="100%" />
+<!-- Footer Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=110&section=footer" alt="" width="100%" />
+</p>
